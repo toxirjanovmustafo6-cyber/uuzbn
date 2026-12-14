@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="uz">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>u.uzbn — UZBN ONLINE by Ikramow</title>
+    <meta
+      name="description"
+      content="u.uzbn (UZBN ONLINE by Ikramow) — Minimalist zamonaviy kiyimlar onlayn do'koni"
+    />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <script>
+      (function () {
+        try {
+          var theme = localStorage.getItem('uuzbn_theme_v1');
+          if (theme === 'dark') {
+            document.documentElement.classList.add('dark');
+          }
+          var lang = localStorage.getItem('uuzbn_lang_v1');
+          if (lang === 'uz' || lang === 'ru' || lang === 'en') {
+            document.documentElement.lang = lang;
+          }
+        } catch (e) {}
+      })();
+    </script>
+  </head>
+  <body class="bg-white text-black antialiased selection:bg-black selection:text-white dark:bg-neutral-950 dark:text-white dark:selection:bg-white dark:selection:text-black">
+    <div id="root"></div>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>
